@@ -1,0 +1,18 @@
+# Terraform cache and state files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Generated dynamic inventories & SSH keys
+inventories/dev/hosts.ini
+inventories/dev/bootstrap.ini
+*.pem
