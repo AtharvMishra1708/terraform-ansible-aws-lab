@@ -1,0 +1,5 @@
+- name: install docker on amazon
+  package:
+    name: docker
+    state: latest
+  become: yes

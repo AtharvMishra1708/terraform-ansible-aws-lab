@@ -1,0 +1,5 @@
+---
+# vars file for role/docker
+
+docker_users:
+  - ubuntu

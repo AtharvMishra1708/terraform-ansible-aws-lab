@@ -1,0 +1,9 @@
+- name: Hello Dosto
+  hosts: workers
+  become: yes
+  
+  vars:
+    - naam: dosto
+  tasks:
+    - name: Greet user
+      command: echo "Hello {{ naam }}" 

@@ -1,0 +1,12 @@
+- name: installing various packages
+  hosts: workers
+  become: yes
+  gather_facts: true
+
+  tasks:
+    - name: installing packages
+      package:
+        name: "{{ item }}"
+        state: latest
+      loop: "{{ packages_to_install }}"
+

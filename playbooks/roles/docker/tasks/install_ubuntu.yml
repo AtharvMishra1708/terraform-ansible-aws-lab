@@ -1,0 +1,5 @@
+- name: Install docker on Ubuntu
+  package:
+    name: docker.io
+    state: latest
+  become: yes
